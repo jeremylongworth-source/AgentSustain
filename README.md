@@ -135,3 +135,14 @@ GitHub private vulnerability reporting is the selected route. Its enablement and
 ## License
 
 Original AgentSustain project material is licensed under [MIT](LICENSE), Copyright (c) 2026 Jeremy Longworth. Third-party standards, publications, data and dependencies retain their own terms; the project license does not relicense them. See [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md) and the [preview distribution status](docs/preview-distribution-status.md).
+
+## Project policies
+
+- [CODE OF CONDUCT](CODE_OF_CONDUCT.md)
+- [CHANGELOG](CHANGELOG.md)
+
+## Support development
+
+If AgentSustain is useful to you, consider [sponsoring development on GitHub](https://github.com/sponsors/jeremylongworth-source).
+
+Part of the [PMGate ecosystem](https://pmgate.ai/).
