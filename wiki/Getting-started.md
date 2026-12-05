@@ -26,3 +26,9 @@ On POSIX shells, use `python3 -m venv .venv` and `.venv/bin/python`. Native Linu
 For agent-host use, read the [skill-consumption guide](https://github.com/jeremylongworth-source/AgentSustain/blob/main/docs/skill-consumption.md) and choose the relevant specialist. Repository presence does not prove automatic host installation or discovery. Keep real private evidence outside version control and use fictional examples in contributions.
 
 The separately prepared helper-preview archive uses `requirements.txt`; the full repository uses `requirements-dev.txt`. See [Preview scope](Preview-scope.md).
+
+## Try a missing-factor case
+
+Run the fictional food-manufacturer example with its electricity factor deliberately omitted. Inspect which physical results remain supported and why the dependent emissions and disclosure results are withheld. Missing evidence is neither an estimate nor zero.
+
+From the repository root, follow the [food-manufacturer walkthrough](https://github.com/jeremylongworth-source/AgentSustain/blob/main/docs/food-manufacturer-workflow.md#inputs-and-reproduction) and its omitted-factor option. A completed run may still return partial or blocked results.

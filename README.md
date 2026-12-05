@@ -1,10 +1,18 @@
 # AgentSustain
 
+![AgentSustain banner with resource-flow diagram with an industrial site and water symbol](docs/assets/agentsustain-banner.jpg)
+
 **Evidence-driven sustainability analysis for AI agents.**
 
 AgentSustain provides reusable agent skills and Python helpers for understanding environmental performance, evaluating improvement opportunities, and preparing sustainability plans. It connects business data, carbon accounting, operational analysis, financial models, targets, and reporting while keeping the evidence and review requirements visible.
 
 The project is designed for developers, sustainability teams, and consultants working with manufacturers, logistics businesses, commercial facilities, and other organizations. Core capabilities are vendor and jurisdiction neutral; framework adapters and jurisdiction modules are maintained separately.
+
+## Try a missing-factor case
+
+Run the fictional food-manufacturer example with its electricity factor deliberately omitted. Inspect which physical results remain supported and why the dependent emissions and disclosure results are withheld. Missing evidence is neither an estimate nor zero.
+
+[Read the Wiki walkthrough](https://github.com/jeremylongworth-source/AgentSustain/wiki/Getting-started#try-a-missing-factor-case).
 
 ## Project status
 
@@ -143,6 +151,6 @@ Original AgentSustain project material is licensed under [MIT](LICENSE), Copyrig
 
 ## Support development
 
-If AgentSustain is useful to you, consider [sponsoring development on GitHub](https://github.com/sponsors/jeremylongworth-source).
+Help fund reproducible sustainability examples, clearer source and uncertainty records, and regression tests that catch unsupported claims before they reach a report. [Sponsor AgentSustain development](https://github.com/sponsors/jeremylongworth-source) through GitHub Sponsors.
 
 Part of the [PMGate ecosystem](https://pmgate.ai/).
