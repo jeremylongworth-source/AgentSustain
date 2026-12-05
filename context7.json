@@ -1,0 +1,32 @@
+{
+  "$schema": "https://context7.com/schema/context7.json",
+  "branch": "main",
+  "projectTitle": "PMGate AgentSustain",
+  "description": "Development-stage sustainability review skills and deterministic helpers with explicit data provenance and missing-factor controls.",
+  "folders": [
+    "wiki"
+  ],
+  "excludeFolders": [
+    "skills",
+    "skillsets",
+    "data",
+    "tests",
+    "scenarios",
+    "evaluations",
+    "scripts",
+    "examples",
+    "router",
+    "schemas"
+  ],
+  "excludeFiles": [
+    "CHANGELOG.md",
+    "CODE_OF_CONDUCT.md",
+    "_Sidebar.md",
+    "_Footer.md"
+  ],
+  "rules": [
+    "Use the fictional food-manufacturer exercise to distinguish supported physical results from withheld emissions and disclosure results.",
+    "Do not guess emission factors. Preserve units, period, organizational boundaries, source provenance, and reviewer obligations.",
+    "Public development is not full v1 readiness. GHG Protocol and Canadian jurisdiction packs are unavailable in this edition."
+  ]
+}
