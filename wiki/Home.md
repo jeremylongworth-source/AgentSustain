@@ -10,4 +10,12 @@ The repository is public and its original project material is MIT licensed. Agen
 - [Validation](Validation.md): recorded checks and their limits.
 - [Release decisions](Release-decisions.md): publication history and remaining gates.
 
+## Try a missing-factor case
+
+[Open the walkthrough](Getting-started.md#try-a-missing-factor-case).
+
+## Support AgentSustain
+
+Help fund reproducible sustainability examples, clearer source and uncertainty records, and regression tests that catch unsupported claims before they reach a report. [Sponsor AgentSustain development](https://github.com/sponsors/jeremylongworth-source) through GitHub Sponsors.
+
 For the complete development sequence, read the [roadmap](https://github.com/jeremylongworth-source/AgentSustain/blob/main/ROADMAP.md). The [README](https://github.com/jeremylongworth-source/AgentSustain#readme) covers the seven specialist entry points and links to their contracts. GHG Protocol and Canadian jurisdiction packs are unavailable in this edition; fictional demonstrations do not substitute for real standards or laws.
